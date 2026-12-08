@@ -1,0 +1,22 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'it.purchiaroni.siglentremote.legacy'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'it.purchiaroni.siglentremote.legacy'
+        minSdk 17
+        targetSdk 28
+        versionCode 1
+        versionName '1.0-legacy'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    lint {
+        checkOnly.add("NewApi")
+    }
+    signingConfigs {
+        debug { enableV1Signing = true; enableV2Signing = true }
+    }
+}
